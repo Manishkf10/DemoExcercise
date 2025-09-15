@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite"	parallel="tests" thread-count="3">
+  <test name="edgeTest">
+  <parameter name="browser" value="edge"></parameter>
+  <parameter name="execution" value="docker"></parameter>
+    <classes>
+      <class name="com.demoqa.testCases.TC001HandlingElement"/>
+    </classes>
+  </test> <!-- Test -->
+  <test name="chromeTest">
+  <parameter name="browser" value="chrome"></parameter>
+ 	<parameter name="execution" value="docker"></parameter>
+    <classes>
+      <class name="com.demoqa.testCases.TC001HandlingElement"/>
+    </classes>
+  </test> <!-- Test -->
+  <test name="firefoxTest">
+  <parameter name="browser" value="firefox"></parameter>
+  <parameter name="execution" value="docker"></parameter>
+    <classes>
+      <class name="com.demoqa.testCases.TC001HandlingElement"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
